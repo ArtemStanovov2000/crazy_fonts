@@ -1,0 +1,34 @@
+body {
+  margin: 0;
+  background-color: #949494;
+}
+
+html, body {
+  height: 100%;
+}
+
+.grid-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Каждая строка — flex-контейнер с переносом */
+.grid-row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap; /* чтобы ячейки не переносились на следующую строку */
+  width: 100%;
+}
+
+/* Ячейка — фиксированный размер */
+.grid-cell {
+  flex: 0 0 auto; /* не растягивается */
+  width: 20px;     /* ширина ячейки */
+  height: 20px;    /* высота ячейки */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
